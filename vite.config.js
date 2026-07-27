@@ -30,5 +30,10 @@ export default defineConfig({
               "src/window",
           )
       }
+    },
+    test: {
+        environment: "jsdom",
+        globals: true,
+        setupFiles: "./src/test/setup.js",
     }
 })
