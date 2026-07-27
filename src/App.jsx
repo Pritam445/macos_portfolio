@@ -1,10 +1,12 @@
 import React from 'react'
-import Navbar from "#components/Navbar.jsx";
+import {Navbar, Welcome} from "#components/index.jsx";
+
 
 const App = () => {
     return (
         <div className="">
             <Navbar />
+            <Welcome />
         </div>
     )
 }
