@@ -1,5 +1,5 @@
 import React from 'react'
-import {Navbar, Welcome} from "#components/index.jsx";
+import {Navbar, Welcome, Dock } from "#components/index.jsx";
 
 
 const App = () => {
@@ -7,6 +7,8 @@ const App = () => {
         <div className="">
             <Navbar />
             <Welcome />
+            <Dock />
+
         </div>
     )
 }
