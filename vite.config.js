@@ -25,9 +25,9 @@ export default defineConfig({
               dirname(fileURLToPath(import.meta.url)),
               "src/hoc",
           ),
-          "#window": resolve(
+          "#windows": resolve(
               dirname(fileURLToPath(import.meta.url)),
-              "src/window",
+              "src/windows",
           )
       }
     }
